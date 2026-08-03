@@ -1,0 +1,61 @@
+
+==================================================
+Timestamp : 2026-08-03 09:38:02
+Scanned   : https://example.com/page?id=1 OR 1=1 UNION SELECT username FROM users
+Risk Level: High
+Matches   : 2
+Detected Patterns:
+  - [High] or 1=1
+  - [High] union select
+
+==================================================
+Timestamp : 2026-08-03 09:38:09
+Scanned   : SLEEP(5) AND extractvalue(1,concat(0x7e,(select database())))
+Risk Level: High
+Matches   : 3
+Detected Patterns:
+  - [High] sleep(
+  - [High] extractvalue(
+  - [Medium] concat(
+
+==================================================
+Timestamp : 2026-08-03 15:55:25
+Scanned   : http://localhost/DVWA/vulnerabilities/sqli/
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.
+
+==================================================
+Timestamp : 2026-08-03 15:55:31
+Scanned   : http://localhost/DVWA/vulnerabilities/sqli/
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.
+
+==================================================
+Timestamp : 2026-08-03 15:56:21
+Scanned   : 1
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.
+
+==================================================
+Timestamp : 2026-08-03 15:56:23
+Scanned   : 2
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.
+
+==================================================
+Timestamp : 2026-08-03 15:56:25
+Scanned   : 3
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.
+
+==================================================
+Timestamp : 2026-08-03 15:56:59
+Scanned   : http://localhost/DVWA/vulnerabilities/sqli/
+Risk Level: Low
+Matches   : 0
+  - No SQL injection patterns detected.

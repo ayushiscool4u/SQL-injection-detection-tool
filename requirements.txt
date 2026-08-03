@@ -1,0 +1,12 @@
+# SQL Injection Detection Tool - Dependencies
+#
+# This project uses ONLY the Python standard library.
+# No third-party packages are required to install or run the tool.
+#
+# To create a virtual environment and install (no-op since none needed):
+#   python -m venv venv
+#   source venv/bin/activate        (Windows: venv\Scripts\activate)
+#   pip install -r requirements.txt
+#
+# This file is intentionally empty of packages so the tool runs anywhere
+# with Python 3 installed.
